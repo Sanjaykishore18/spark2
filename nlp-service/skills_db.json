@@ -1,0 +1,75 @@
+{
+  "programming_languages": [
+    "python", "javascript", "typescript", "java", "c", "c++", "c#", "go", "golang", "rust",
+    "kotlin", "swift", "ruby", "php", "scala", "r", "matlab", "perl", "dart", "lua",
+    "shell", "bash", "powershell", "groovy", "haskell", "elixir", "clojure", "f#", "vb.net"
+  ],
+  "web_frontend": [
+    "react", "react.js", "reactjs", "vue", "vue.js", "vuejs", "angular", "angularjs",
+    "next.js", "nextjs", "nuxt.js", "nuxtjs", "svelte", "html", "html5", "css", "css3",
+    "sass", "scss", "less", "tailwind", "tailwindcss", "bootstrap", "material-ui",
+    "ant design", "jquery", "redux", "mobx", "webpack", "vite", "babel", "graphql",
+    "apollo", "gatsby", "remix", "astro", "storybook", "figma", "sketch"
+  ],
+  "web_backend": [
+    "node.js", "nodejs", "express", "express.js", "django", "flask", "fastapi",
+    "spring", "spring boot", "rails", "ruby on rails", "laravel", "asp.net",
+    "fastify", "nestjs", "nest.js", "koa", "hapi", "phoenix", "gin", "fiber",
+    "rest api", "restful", "graphql", "grpc", "microservices", "websocket"
+  ],
+  "databases": [
+    "mysql", "postgresql", "postgres", "mongodb", "redis", "elasticsearch", "cassandra",
+    "dynamodb", "oracle", "sqlite", "mariadb", "neo4j", "influxdb", "firebase",
+    "firestore", "supabase", "prisma", "sequelize", "mongoose", "typeorm", "sqlalchemy"
+  ],
+  "cloud_devops": [
+    "aws", "azure", "gcp", "google cloud", "docker", "kubernetes", "k8s", "terraform",
+    "ansible", "jenkins", "github actions", "gitlab ci", "circleci", "travis ci",
+    "helm", "prometheus", "grafana", "nginx", "apache", "linux", "unix",
+    "ci/cd", "devops", "sre", "infrastructure as code", "serverless", "lambda",
+    "ec2", "s3", "rds", "cloudformation", "pulumi", "vagrant"
+  ],
+  "ai_ml": [
+    "machine learning", "ml", "deep learning", "dl", "artificial intelligence", "ai",
+    "tensorflow", "pytorch", "keras", "scikit-learn", "sklearn", "pandas", "numpy",
+    "matplotlib", "seaborn", "opencv", "nlp", "natural language processing",
+    "computer vision", "neural network", "cnn", "rnn", "lstm", "transformer",
+    "bert", "gpt", "llm", "large language model", "hugging face", "langchain",
+    "reinforcement learning", "data science", "data analysis", "data engineering",
+    "feature engineering", "model deployment", "mlflow", "kubeflow", "spark",
+    "hadoop", "airflow", "dbt", "tableau", "power bi", "looker"
+  ],
+  "mobile": [
+    "android", "ios", "react native", "flutter", "xamarin", "ionic", "cordova",
+    "swift", "objective-c", "kotlin", "java android"
+  ],
+  "tools": [
+    "git", "github", "gitlab", "bitbucket", "jira", "confluence", "trello",
+    "slack", "vscode", "intellij", "postman", "swagger", "linux", "vim",
+    "agile", "scrum", "kanban", "tdd", "bdd", "ci/cd", "oauth", "jwt",
+    "rest", "soap", "rabbitmq", "kafka", "celery", "redis queue"
+  ],
+  "normalizations": {
+    "nodejs": "node.js",
+    "reactjs": "react",
+    "vuejs": "vue.js",
+    "angularjs": "angular",
+    "nextjs": "next.js",
+    "nestjs": "nest.js",
+    "ml": "machine learning",
+    "dl": "deep learning",
+    "ai": "artificial intelligence",
+    "nlp": "natural language processing",
+    "k8s": "kubernetes",
+    "aws": "amazon web services",
+    "gcp": "google cloud platform",
+    "js": "javascript",
+    "ts": "typescript",
+    "py": "python",
+    "pg": "postgresql",
+    "mongo": "mongodb",
+    "sklearn": "scikit-learn",
+    "tf": "tensorflow",
+    "cv": "computer vision"
+  }
+}

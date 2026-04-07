@@ -1,0 +1,29 @@
+# Directories
+node_modules/
+__pycache__/
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store
+
+# OS generated files
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+.next/
+
+# IDE and Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+frontend/node_modules/
+backend/node_modules/
+nlp-service/__pycache__/
